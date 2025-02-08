@@ -3,6 +3,8 @@
 ## Overview
 The Commits Formatter is a web application built with **Next.js 15**, **Tailwind CSS**, and **TypeScript**. It helps developers format Git commit messages following best practices, using predefined commit types with associated emojis.
 
+![image](https://github.com/user-attachments/assets/37c26314-ed01-4e77-a66f-cc64dd80836d)
+
 ## Features
 - Select a commit type from a predefined list with emojis.
 - Input a target scope (e.g., `component`, `global`).
